@@ -1,0 +1,62 @@
+Build a complete AI-powered YouTube channel management system named **CIKKI AI** for my YouTube channel:
+
+Channel: https://www.youtube.com/@ROYAL_ji_GAMING
+
+Create all of the following:
+
+1. RESPONSIVE WEBSITE
+- Modern gaming-style dashboard.
+- Dark black and purple theme with neon effects.
+- Mobile and desktop responsive.
+- Hindi and English language support.
+
+2. ANDROID APP
+- Build an installable Android application.
+- Same features as the website.
+- Secure admin login.
+
+3. AI ASSISTANT
+- Name: CIKKI AI.
+- Hindi and English voice commands.
+- AI chat assistant.
+- Generate gaming video ideas, titles, descriptions, tags, hashtags and Shorts scripts.
+
+4. YOUTUBE MANAGEMENT
+- Connect my YouTube channel using Google OAuth.
+- Show subscribers, views and channel statistics.
+- List all uploaded videos.
+- Read video comments.
+- Generate suggested comment replies.
+- Upload videos with title, description, tags and thumbnail.
+- Ask admin approval before publishing, deleting or replying.
+
+5. ADMIN DASHBOARD
+- Admin-only access.
+- Control website and Android app.
+- Manage Google connection.
+- Manage AI settings.
+- Approval system.
+- Activity logs.
+
+6. MCP SERVER
+- Build a complete MCP server using Python.
+- Use Streamable HTTP transport.
+- Create tools for channel information, videos, analytics, comments and approved upload actions.
+- Provide deployment instructions.
+- Generate a remote HTTPS MCP endpoint after hosting.
+
+7. SECURITY
+- Never expose Google API secrets.
+- Store tokens securely.
+- Use authentication and admin permissions.
+- Require explicit approval for important actions.
+- Never fake YouTube statistics or upload success.
+
+8. DELIVERY
+- Generate complete working source code.
+- Include frontend, backend, database and MCP server.
+- Include requirements.txt, Dockerfile and README.md.
+- Include Android build instructions.
+- Make the project ready for GitHub deployment.
+
+IMPORTANT: Do not create only a demo or static design. Build functional features with real API integration. Clearly identify anything requiring API credentials or external hosting.
